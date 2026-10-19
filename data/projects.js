@@ -166,6 +166,46 @@ window.PROJECTS = [
   },
 
   {
+    id: "qumair",
+    sectors: ["tech"],
+    size: "full",
+    client: { ar: "نادي الذكاء الاصطناعي، الجامعة العربية المفتوحة", en: "AI Club, Arab Open University" },
+    title: { ar: "قُمَير: رفيقك في عالم الفضاء", en: "Qumair: your companion in space" },
+    summary: {
+      ar: "مساعد تعليمي تفاعلي بشخصية ثلاثية الأبعاد، يحاورك بالصوت والكتابة عن الفضاء وإنجازات المملكة. جرّبه مباشرة.",
+      en: "An interactive learning companion with a 3D character that talks with you by voice or text about space and Saudi achievements. Try it live."
+    },
+    problem: {
+      ar: "معلومات الفضاء تُقدَّم غالبًا نصًا يُقرأ، فيصعب أن تشدّ الطلاب والزوار في المعارض والأنشطة الجامعية، أو تدفعهم إلى السؤال التالي.",
+      en: "Space content is usually text to read, which rarely holds students and visitors at exhibitions and university events, or prompts their next question."
+    },
+    solution: {
+      ar: "بنيت شخصيتين ثلاثيتي الأبعاد: قُمَير لقسم الطلاب، وقُمَيرة لقسم الطالبات، لكلٍّ منهما صوتها ومساعدها الصوتي المباشر عبر ElevenLabs. تضم المكتبة 110 أسئلة بإجابات تبدأ مختصرة وتتوسع عند الطلب، ورحلة سردية من ستة فصول عن المملكة والفضاء، والأسئلة الجديدة يجيب عنها المساعد مباشرة. والخدمات المدفوعة متوقفة افتراضيًا ولا تعمل إلا بتفعيل يدوي، حمايةً للرصيد.",
+      en: "I built two 3D characters, Qumair for the male section and Qumaira for the female section, each with its own voice and live voice assistant on ElevenLabs. A library of 110 questions gives short answers that expand on request, a six-chapter story covers Saudi Arabia and space, and new questions go to the live assistant. Paid services are off by default and run only when switched on manually, to protect credit."
+    },
+    result: {
+      ar: "تجربة جاهزة للمعارض والفصول: 110 أسئلة، وشخصيتان بصوتين مختلفين، وحوار بالصوت أو الكتابة، بمصادر موثقة من ناسا وصندوق الاستثمارات العامة.",
+      en: "An experience ready for exhibitions and classrooms: 110 questions, two characters with distinct voices, and voice or text conversation, with sources from NASA and the Public Investment Fund."
+    },
+    features: {
+      ar: ["شخصية ثلاثية الأبعاد متحركة", "حوار بالصوت أو الكتابة", "110 أسئلة في مكتبة المعرفة", "قسمان بشخصيتين وصوتين", "رحلة المملكة والفضاء في 6 فصول", "خدمات مدفوعة متوقفة افتراضيًا"],
+      en: ["Animated 3D character", "Voice or text conversation", "110-question knowledge library", "Two sections, two characters and voices", "Six-chapter Saudi space journey", "Paid services off by default"]
+    },
+    visual: {
+      type: "gallery",
+      cover: { src: "assets/qumair/qumair.webp", alt: { ar: "قُمَير: شخصية ثلاثية الأبعاد في واجهة المشروع", en: "Qumair: a 3D character on the project's home screen" } },
+      images: [
+        { src: "assets/qumair/qumair.webp", alt: { ar: "قسم الطلاب مع قُمَير", en: "The male section with Qumair" }, caption: { ar: "قسم الطلاب: قُمَير وصوته ومساعده المباشر", en: "Male section: Qumair, his voice and live assistant" } },
+        { src: "assets/qumair/qumaira.webp", alt: { ar: "قسم الطالبات مع قُمَيرة", en: "The female section with Qumaira" }, caption: { ar: "قسم الطالبات: قُمَيرة بهويتها وصوتها المستقل", en: "Female section: Qumaira with her own look and voice" } }
+      ]
+    },
+    links: [
+      { label: { ar: "جرّب قُمَير", en: "Try Qumair" }, href: "https://al-shuaibi.github.io/qumair/" },
+      { label: { ar: "جرّب قُمَيرة", en: "Try Qumaira" }, href: "https://al-shuaibi.github.io/qumair/?section=female" }
+    ]
+  },
+
+  {
     id: "voice",
     sectors: ["consulting", "tech"],
     size: "full",
