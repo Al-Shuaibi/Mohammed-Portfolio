@@ -492,10 +492,10 @@ window.PROJECTS = [
     size: "regular",
     own: true,
     status: { ar: "قيد الدراسة", en: "Under study" },
-    title: { ar: "منصة ربط للزواج بين النخبة والمتعلمين", en: "A marriage-matching platform for accomplished, educated people" },
+    title: { ar: "منصة تعارف بين النخبة والمتعلمين", en: "An introductions platform for accomplished, educated people" },
     summary: {
-      ar: "منصة رقمية أدرس جدواها، تربط بين النخبة والمتعلمين بهدف الزواج انطلاقًا من الاهتمامات المهنية والدراسية المشتركة.",
-      en: "A digital platform I'm studying: it connects accomplished, educated people for marriage, starting from shared professional and academic interests."
+      ar: "منصة رقمية أدرس جدواها، تربط بين النخبة والمتعلمين بهدف التعارف انطلاقًا من الاهتمامات المهنية والدراسية المشتركة.",
+      en: "A digital platform I'm studying: it connects accomplished, educated people, starting from shared professional and academic interests."
     },
     problem: {
       ar: "منصات التعارف العامة لا تناسب من يبحث عن شريك يشاركه مستواه التعليمي واهتماماته الجادة، فيضيع وقته في ترشيحات بعيدة عنه.",
@@ -506,8 +506,8 @@ window.PROJECTS = [
       en: "A platform where matching is built on shared professional or academic interests, so both sides start from real common ground."
     },
     result: {
-      ar: "ترشيحات أقل وأدق، تقود إلى تواصل جاد بهدف الزواج.",
-      en: "Fewer, more accurate matches that lead to serious contact aimed at marriage."
+      ar: "ترشيحات أقل وأدق، تقود إلى تعارف جاد.",
+      en: "Fewer, more accurate matches that lead to serious, meaningful connections."
     },
     labels: { solution: "dh_solution", result: "dh_goal" },
     phases: [
