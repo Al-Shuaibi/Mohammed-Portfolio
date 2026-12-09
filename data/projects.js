@@ -145,7 +145,7 @@ window.PROJECTS = [
     size: "wide",
     client: { ar: "مكتب ياسين خياط للمحاماة", en: "Yaseen K. Khayyat Law Office" },
     note: { ar: "نظام داخلي خاص", en: "Private internal system" },
-    title: { ar: "نظام الإدارة المالية والقانونية للمكتب", en: "The office's financial and legal management system" },
+    title: { ar: "النظام الداخلي لمكتب المحاماة", en: "The law office's internal system" },
     summary: {
       ar: "نظام بنيته لمكتب محاماة سعودي يجمع ماليته وعقوده وفواتيره وتقاريره في مكان واحد.",
       en: "A system I built for a Saudi law office, bringing its finances, contracts, invoices and reports into one place."
@@ -185,7 +185,7 @@ window.PROJECTS = [
     size: "wide",
     client: { ar: "لمبارت للأخشاب والنجارة", en: "Lambart, wood and carpentry" },
     status: { ar: "قيد التنفيذ", en: "In progress" },
-    title: { ar: "نظام تشغيل متكامل: من المقاسات حتى التحصيل", en: "End-to-end operations system: from measurements to collection" },
+    title: { ar: "نظام لمبارت", en: "The Lambart system" },
     summary: {
       ar: "نظام أبنيه حاليًا لشركة لمبارت يدير رحلة المشروع كاملة: المقاسات، فالتسعير، فالتنفيذ، حتى التسليم والتحصيل. اكتمل نحو 90% منه.",
       en: "A system I'm building for Lambart, running the whole project journey: measurements, quoting, execution, through to handover and collection. About 90% complete."
