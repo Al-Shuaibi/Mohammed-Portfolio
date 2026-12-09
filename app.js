@@ -616,7 +616,7 @@
         '<div class="pd-block res"><h3>' + esc(t(lab.result || "result")) + "</h3><p>" + esc(L(p.result)) + "</p></div>" +
       "</div>" + phases + roadmap +
       (feats.length ? '<div class="pd-feats"><h3 class="pd-sub">' + esc(t("features")) + "</h3><ul>" + feats.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul></div>" : "") +
-      '<div class="pd-actions">' + links + '<a class="btn btn-solid" href="#contact" data-similar="' + p.id + '">' + esc(p.cta === "early" ? t("dh_early") : t("similar")) + "</a></div>";
+      '<div class="pd-actions">' + links + '<a class="btn btn-solid" href="#contact" data-similar="' + p.id + '">' + esc(p.cta === "early" ? t("dh_early") : p.cta === "trial" ? t("sk_trial") : t("similar")) + "</a></div>";
     bindPlayers($("#pd-inner"));
     bindSheet($("#pd-inner"));
     bindCalc($("#pd-inner"));
@@ -625,6 +625,7 @@
       e.preventDefault();
       closeDialog(function () {
         if (p.cta === "early") goToContact({ text: t("dh_early_msg"), type: "type_dhimma", sector: "other" });
+        else if (p.cta === "trial") goToContact({ text: t("sk_trial_msg"), type: "type_project", sector: "tech" });
         else requestSimilar(p);
       });
     });

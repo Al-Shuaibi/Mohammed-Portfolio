@@ -94,6 +94,52 @@ window.PROJECTS = [
   },
 
   {
+    id: "sakratir",
+    sectors: ["tech"],
+    size: "wide",
+    own: true,
+    status: { ar: "نسخة تجريبية", en: "Personal beta" },
+    cta: "trial",
+    title: { ar: "سكرتير: سكرتيرك الشخصي بالصوت", en: "Sakratir: a voice personal secretary" },
+    summary: {
+      ar: "تطبيق جوال باللهجة السعودية: تقول له ما جرى في يومك، فيرتّبه زيارات ومواعيد ومهام ويذكّرك بها.",
+      en: "A mobile app in Saudi dialect: tell it what happened in your day, and it turns it into visits, appointments and tasks, then reminds you of them."
+    },
+    problem: {
+      ar: "بعد يوم ميداني مليء بالزيارات والمواعيد، يبقى تدوينها وترتيبها عبئًا مؤجلًا، فتضيع التفاصيل وتُنسى المتابعات.",
+      en: "After a field day full of visits and meetings, writing it all up is the chore that keeps getting postponed, so details get lost and follow-ups forgotten."
+    },
+    solution: {
+      ar: "تطبيق Flutter يعمل بالصوت عبر Gemini Live: تضغط الميكروفون وتتحدث بلهجتك: «زرت مؤسسة النخبة وقابلت سعدًا، وعندي موعد معهم الثلاثاء»، فيفهم نوع الحدث ويسأل عن الناقص، وتمتلئ المسودة أمامك ولا يُحفظ شيء إلا بعد موافقتك. خلفه Supabase بصلاحيات على مستوى الصف، وتخزين محلي وطابور رفع للعمل دون إنترنت.",
+      en: "A Flutter app that runs on voice through Gemini Live: press the mic and speak naturally \u2014 \u201cI visited Al-Nukhba and met Saad, and I have a meeting with them on Tuesday\u201d \u2014 and it understands the event type, asks for what is missing, and fills a draft in front of you; nothing is saved until you approve. Behind it: Supabase with row-level security, plus local storage and an upload queue for offline work."
+    },
+    result: {
+      ar: "زياراتك ومواعيدك ومهامك تُسجَّل بالكلام في لحظتها، واليوم والتقويم والسجل في مكان واحد، مع تذكير في وقته يعمل حتى دون إنترنت.",
+      en: "Visits, appointments and tasks captured by voice in the moment, with today, calendar and history in one place, and reminders that fire even offline."
+    },
+    phases: [
+      { tag: { ar: "الآن", en: "Now" }, text: { ar: "نسخة تجريبية شخصية على أندرويد", en: "A personal beta on Android" } },
+      { tag: { ar: "التالي", en: "Next" }, text: { ar: "النشر العام: السعودية أولًا، ثم iOS والويب، بالعربية والإنجليزية", en: "Public release: Saudi Arabia first, then iOS and web, in Arabic and English" } }
+    ],
+    features: {
+      ar: ["محادثة صوتية باللهجة السعودية تسأل عن الناقص لكل نوع: زيارة أو موعد أو مهمة أو ملاحظة", "لا يُحفظ شيء إلا بعد موافقتك: المسودة أمامك وتعدّلها باللمس", "تذكيرات قبل كل موعد ومهمة، تعمل حتى دون إنترنت", "اليوم والتقويم والسجل في مكان واحد، مع بحث", "مرفقات: صورة أو ملف على المهمة أو الموعد أو الزيارة", "وضع تركيز بجولات (بومودورو) يرتبط بمهامك", "لا يُحفظ أي تسجيل صوتي: النص فقط، وبياناتك قابلة للتصدير كاملة"],
+      en: ["A voice conversation in Saudi dialect that asks the right questions per type: visit, appointment, task or note", "Nothing saved without your approval: the draft fills in front of you and every field is editable by touch", "Reminders before every appointment and task, even offline", "Today, calendar and history in one place, with search", "Attachments: a photo or file on any task, appointment or visit", "A focus mode with rounds (Pomodoro) tied to your tasks", "No audio is ever stored: text only, and all your data is exportable"]
+    },
+    visual: {
+      type: "gallery",
+      cover: { src: "assets/sakratir/cover.webp", alt: { ar: "ثلاث شاشات من تطبيق سكرتير: اليوم والتقويم وتقدّمي", en: "Three Sakratir screens: today, calendar and progress" } },
+      images: [
+        { src: "assets/sakratir/s1.webp", thumb: "assets/sakratir/s1-t.webp", alt: { ar: "شاشة اليوم", en: "Today screen" }, caption: { ar: "اليوم: المهام والمواعيد والزيارات، والمسودات التي تنتظر موافقتك", en: "Today: tasks, appointments and visits, with drafts awaiting your approval" } },
+        { src: "assets/sakratir/s2.webp", thumb: "assets/sakratir/s2-t.webp", alt: { ar: "اختيار مهمة لجولة تركيز", en: "Picking a task for a focus round" }, caption: { ar: "وضع التركيز: اختر مهمة وابدأ الجولة", en: "Focus mode: pick a task and start the round" } },
+        { src: "assets/sakratir/s3.webp", thumb: "assets/sakratir/s3-t.webp", alt: { ar: "التقويم", en: "Calendar" }, caption: { ar: "التقويم: اليوم وغدًا في لمحة", en: "The calendar: today and tomorrow at a glance" } },
+        { src: "assets/sakratir/s4.webp", thumb: "assets/sakratir/s4-t.webp", alt: { ar: "سجل الزيارات", en: "Visits log" }, caption: { ar: "السجل: كل ما سجّلته من زيارات ومواعيد ومهام وملاحظات", en: "History: every visit, appointment, task and note you logged" } },
+        { src: "assets/sakratir/s5.webp", thumb: "assets/sakratir/s5-t.webp", alt: { ar: "شاشة تقدّمي", en: "Progress screen" }, caption: { ar: "تقدّمي: سلسلة الأيام ودقائق التركيز وما أنجزته", en: "Progress: your streak, focus minutes and what you got done" } }
+      ]
+    },
+    links: []
+  },
+
+  {
     id: "law",
     sectors: ["consulting", "tech"],
     size: "wide",
