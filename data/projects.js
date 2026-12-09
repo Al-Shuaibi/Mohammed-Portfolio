@@ -487,43 +487,6 @@ window.PROJECTS = [
   },
 
   {
-    id: "elite",
-    sectors: ["tech"],
-    size: "regular",
-    own: true,
-    status: { ar: "قيد الدراسة", en: "Under study" },
-    title: { ar: "منصة تعارف بين النخبة والمتعلمين", en: "An introductions platform for accomplished, educated people" },
-    summary: {
-      ar: "منصة رقمية أدرس جدواها، تربط بين النخبة والمتعلمين بهدف التعارف انطلاقًا من الاهتمامات المهنية والدراسية المشتركة.",
-      en: "A digital platform I'm studying: it connects accomplished, educated people, starting from shared professional and academic interests."
-    },
-    problem: {
-      ar: "منصات التعارف العامة لا تناسب من يبحث عن شريك يشاركه مستواه التعليمي واهتماماته الجادة، فيضيع وقته في ترشيحات بعيدة عنه.",
-      en: "General matching platforms don't suit people looking for a partner who shares their education and serious interests, so their time goes to matches far from what they want."
-    },
-    solution: {
-      ar: "منصة يُبنى الترشيح فيها على الاهتمامات المشتركة المهنية أو الدراسية، فيلتقي الطرفان على أرضية حقيقية من البداية.",
-      en: "A platform where matching is built on shared professional or academic interests, so both sides start from real common ground."
-    },
-    result: {
-      ar: "ترشيحات أقل وأدق، تقود إلى تعارف جاد.",
-      en: "Fewer, more accurate matches that lead to serious, meaningful connections."
-    },
-    labels: { solution: "dh_solution", result: "dh_goal" },
-    phases: [
-      { tag: { ar: "الآن", en: "Now" }, text: { ar: "دراسة الجدوى", en: "Feasibility study" } },
-      { tag: { ar: "التالي", en: "Next" }, text: { ar: "بناء النسخة الأولى", en: "Building the first version" } }
-    ],
-    visual: {
-      type: "image",
-      src: "assets/match-concept.webp",
-      alt: { ar: "تصوّر لفكرة المطابقة: ملفان مهنيان بينهما اهتمامات مشتركة", en: "Concept of the matching idea: two professional profiles with shared interests" }
-    },
-    note: { ar: "تصوّر توضيحي", en: "Concept" },
-    links: []
-  },
-
-  {
     id: "tea",
     sectors: ["tech"],
     size: "regular",
