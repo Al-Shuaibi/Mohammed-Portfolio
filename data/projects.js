@@ -94,6 +94,90 @@ window.PROJECTS = [
   },
 
   {
+    id: "law",
+    sectors: ["consulting", "tech"],
+    size: "wide",
+    client: { ar: "مكتب ياسين خياط للمحاماة", en: "Yaseen K. Khayyat Law Office" },
+    note: { ar: "نظام داخلي خاص", en: "Private internal system" },
+    title: { ar: "نظام الإدارة المالية والقانونية للمكتب", en: "The office's financial and legal management system" },
+    summary: {
+      ar: "نظام بنيته لمكتب محاماة سعودي يجمع ماليته وعقوده وفواتيره وتقاريره في مكان واحد.",
+      en: "A system I built for a Saudi law office, bringing its finances, contracts, invoices and reports into one place."
+    },
+    problem: {
+      ar: "إيرادات المكتب ومصروفاته وعقوده وفواتيره موزعة بين ملفات منفصلة، فلا يظهر الموقف المالي الكامل إلا بجمع يدوي، وقد يقترب انتهاء عقد دون انتباه.",
+      en: "The office's income, expenses, contracts and invoices lived in separate files, so the full financial picture took manual compiling, and a contract could near its expiry unnoticed."
+    },
+    solution: {
+      ar: "نظام داخلي يجمعها كلها: كل إيراد ومصروف بتصنيفه ومرفقاته والضريبة محسوبة تلقائيًا، وكل عقد بمدته وقيمته ورقم توثيقه في ناجز، وكل فاتورة بما سُدد منها وما تبقى، مع لوحة تحكم تعرض الصورة كاملة لحظة بلحظة.",
+      en: "An internal system that brings it all together: every income and expense with its category, attachments and automatic VAT, every contract with its term, value and Najiz documentation number, and every invoice with what has been paid and what remains, plus a dashboard showing the full picture in real time."
+    },
+    result: {
+      ar: "المعاملات والعقود والفواتير والتقارير في نظام واحد، بالعربية والإنجليزية.",
+      en: "Transactions, contracts, invoices and reports in one system, in Arabic and English."
+    },
+    features: {
+      ar: ["ضريبة القيمة المضافة 15% تُحسب تلقائيًا في كل معاملة", "متابعة العقود ورقم توثيقها في ناجز، وتنبيه قبل انتهائها بـ30 و60 و90 يومًا", "إصدار الفواتير ومتابعة المحصّل والمتبقي لكل عميل", "تقارير قانونية ومالية تُصدَّر PDF وExcel، مع نسخ احتياطي", "اقتراح ذكي لوصف المعاملة"],
+      en: ["15% VAT calculated automatically on every transaction", "Contract tracking with the Najiz documentation number, and alerts 30, 60 and 90 days before expiry", "Invoicing, with paid and outstanding amounts tracked per client", "Legal and financial reports exported to PDF and Excel, plus backups", "Smart suggestions for transaction descriptions"]
+    },
+    visual: {
+      type: "gallery",
+      images: [
+        { src: "assets/law/law-1.webp", thumb: "assets/law/law-1-t.webp", alt: { ar: "لوحة التحكم", en: "Dashboard" }, caption: { ar: "لوحة التحكم: الموقف المالي لحظة بلحظة", en: "Dashboard: the financial picture in real time" } },
+        { src: "assets/law/law-2.webp", thumb: "assets/law/law-2-t.webp", alt: { ar: "سجل المعاملات مع الضريبة", en: "Transactions with VAT" }, caption: { ar: "سجل المعاملات، والضريبة محسوبة تلقائيًا", en: "The transactions log, with VAT calculated automatically" } },
+        { src: "assets/law/law-3.webp", thumb: "assets/law/law-3-t.webp", alt: { ar: "إضافة معاملة واقتراح ذكي للوصف", en: "Adding a transaction, with a smart description" }, caption: { ar: "إضافة معاملة، مع اقتراح ذكي للوصف", en: "Adding a transaction, with a smart description suggestion" } },
+        { src: "assets/law/law-4.webp", thumb: "assets/law/law-4-t.webp", alt: { ar: "العقود: المدة والتجديد", en: "Contracts: term and renewal" }, caption: { ar: "العقود: المدة والقيمة والتجديد", en: "Contracts: term, value and renewal" } },
+        { src: "assets/law/law-5.webp", thumb: "assets/law/law-5-t.webp", alt: { ar: "التقارير القانونية والتحليلات", en: "Legal reports and analytics" }, caption: { ar: "التقارير القانونية والتحليلات", en: "Legal reports and analytics" } }
+      ]
+    },
+    links: []
+  },
+
+  {
+    id: "ops",
+    sectors: ["consulting", "tech"],
+    size: "wide",
+    client: { ar: "لمبارت للأخشاب والنجارة", en: "Lambart, wood and carpentry" },
+    status: { ar: "قيد التنفيذ", en: "In progress" },
+    title: { ar: "نظام تشغيل متكامل: من المقاسات حتى التحصيل", en: "End-to-end operations system: from measurements to collection" },
+    summary: {
+      ar: "نظام أبنيه حاليًا لشركة لمبارت يدير رحلة المشروع كاملة: المقاسات، فالتسعير، فالتنفيذ، حتى التسليم والتحصيل. اكتمل نحو 90% منه.",
+      en: "A system I'm building for Lambart, running the whole project journey: measurements, quoting, execution, through to handover and collection. About 90% complete."
+    },
+    problem: {
+      ar: "رحلة كل مشروع موزعة بين الأقسام: المقاسات في مكان، والتسعير في آخر، والتنفيذ والدفعات يُتابعان يدويًا، فيختل تسلسل الخطوات وتفوت المواعيد دون تنبيه.",
+      en: "Each project's journey was split across departments: measurements in one place, quoting in another, and execution and payments tracked by hand, so steps fell out of sequence and deadlines slipped with no warning."
+    },
+    solution: {
+      ar: "نظام على Google Sheets ولوحة إدارة مربوطة به تقرأ بياناته تلقائيًا. كل قسم يعمل في مرحلته، والنظام يفتح الخطوة التالية بنفسه: إصدار المقاسات يفتح التسعير، وإرسال العرض يفتح التفاوض، والاتفاق يفتح التنفيذ وجدول الدفعات، ثم يرسل المشاريع وحالاتها إلى حساب كل موظف حسب مهمته.",
+      en: "A system on Google Sheets with a management dashboard that reads its data automatically. Each department works in its own stage, and the system opens the next step by itself: issued measurements open quoting, a sent quote opens negotiation, and an agreement opens execution and the payment schedule, then it sends projects and statuses to each employee's account by role."
+    },
+    result: {
+      ar: "لوحة إدارة لحظية تعرض الإنجاز مقابل الجدول والتحصيل وما يحتاج الانتباه، وكل موظف يستلم مهامه في حسابه.",
+      en: "A live management dashboard showing progress against schedule, collection and what needs attention, with every employee receiving their tasks in their own account."
+    },
+    labels: { solution: "dh_solution" },
+    phases: [
+      { tag: { ar: "الآن", en: "Now" }, text: { ar: "نظام يعمل على Google Sheets مع فريق الشركة", en: "A working system on Google Sheets with the company team" } },
+      { tag: { ar: "التالي", en: "Next" }, text: { ar: "منصة ويب خاصة بالشركة", en: "A dedicated web platform for the company" } }
+    ],
+    features: {
+      ar: ["فتح تلقائي للخطوة التالية بين الأقسام", "إرسال المشاريع والحالات إلى حساب كل موظف حسب مهمته", "مجلد على Google Drive لكل مشروع بثمانية أقسام يُنشأ تلقائيًا", "تنبيهات آلية للتأخير والدفعات المستحقة", "سجل لكل تغيير"],
+      en: ["The next step opens automatically between departments", "Projects and statuses sent to each employee's account by role", "A Google Drive folder with eight sections created automatically per project", "Automatic alerts for delays and due payments", "A log of every change"]
+    },
+    visual: {
+      type: "gallery",
+      images: [
+        { src: "assets/lambart/lambart-1.webp", thumb: "assets/lambart/lambart-1-t.webp", alt: { ar: "لوحة الإدارة", en: "Management dashboard" }, caption: { ar: "لوحة الإدارة: الإنجاز مقابل الجدول، والتحصيل", en: "The management dashboard: progress against schedule, and collection" } },
+        { src: "assets/lambart/lambart-2.webp", thumb: "assets/lambart/lambart-2-t.webp", alt: { ar: "شيت المشاريع الذي تقرأ منه اللوحة", en: "The projects sheet the dashboard reads from" }, caption: { ar: "شيت المشاريع الذي تقرأ منه اللوحة", en: "The projects sheet the dashboard reads from" } },
+        { src: "assets/lambart/lambart-3.webp", thumb: "assets/lambart/lambart-3-t.webp", alt: { ar: "شيت الدفعات وحالاتها", en: "The payments sheet and statuses" }, caption: { ar: "الدفعات وحالاتها وجدولها", en: "Payments, their statuses and schedule" } },
+        { src: "assets/lambart/lambart-4.webp", thumb: "assets/lambart/lambart-4-t.webp", alt: { ar: "مجلد المشروع على Google Drive", en: "The project folder on Google Drive" }, caption: { ar: "مجلد المشروع على Google Drive: ثمانية أقسام تُنشأ تلقائيًا", en: "The project's Google Drive folder: eight sections created automatically" } }
+      ]
+    },
+    links: []
+  },
+
+  {
     id: "mozn",
     sectors: ["consulting", "tech"],
     size: "wide",
@@ -130,6 +214,44 @@ window.PROJECTS = [
   },
 
   {
+    id: "mkya",
+    sectors: ["tech", "consulting"],
+    size: "wide",
+    client: { ar: "حيدر وعليان للمراجعة والاستشارات", en: "Haider & Alyan Audit and Consulting" },
+    title: { ar: "موقع تعريفي ونظام حجز مواعيد", en: "A company website with appointment booking" },
+    summary: {
+      ar: "موقع بنيته لمكتب محاسبين قانونيين بخبرة تتجاوز 20 عامًا ومكتبين في صنعاء وجدة، مع حجز موعد في ثلاث خطوات.",
+      en: "A website I built for a CPA firm with 20+ years of experience and offices in Sana'a and Jeddah, with booking in three steps."
+    },
+    problem: {
+      ar: "خدمات المكتب وخبرته لا تظهر في مكان واحد يوجَّه إليه العملاء، وطلب موعد يمر برسائل ومكالمات متفرقة.",
+      en: "The firm's services and experience had no single place to point clients to, and requesting a meeting went through scattered calls and messages."
+    },
+    solution: {
+      ar: "موقع يعرّف بخدمات المراجعة والزكاة والضرائب والاستشارات، ويقدّم الشريكين والمكتبين. يختار العميل نوع الموعد وطريقته واليوم بالتاريخين الميلادي والهجري، فيصل طلبه إلى المكتب مباشرة ويُضاف الموعد إلى تقويمه.",
+      en: "A website presenting the firm's audit, zakat, tax and advisory services, its two partners and both offices. Clients choose the meeting type, format and day, in Gregorian and Hijri dates; the request goes straight to the firm and the meeting is added to its calendar."
+    },
+    result: {
+      ar: "حجز موعد في ثلاث خطوات، بالعربية والإنجليزية.",
+      en: "Booking in three steps, in Arabic and English."
+    },
+    features: {
+      ar: ["حجز في ثلاث خطوات: نوع الموعد وطريقته واليوم", "التاريخان الميلادي والهجري", "واجهة بالعربية والإنجليزية", "الطلب يصل للمكتب مباشرة ويُضاف إلى التقويم"],
+      en: ["Three-step booking: type, format and day", "Gregorian and Hijri dates", "Arabic and English interface", "Requests reach the firm directly and land on the calendar"]
+    },
+    visual: {
+      type: "gallery",
+      images: [
+        { src: "assets/mkya/mkya-1.webp", thumb: "assets/mkya/mkya-1-t.webp", alt: { ar: "الصفحة الرئيسية", en: "Home page" }, caption: { ar: "الصفحة الرئيسية", en: "The home page" } },
+        { src: "assets/mkya/mkya-2.webp", thumb: "assets/mkya/mkya-2-t.webp", alt: { ar: "الخدمات", en: "Services" }, caption: { ar: "خدمات المراجعة والزكاة والضرائب والاستشارات", en: "Audit, zakat, tax and advisory services" } },
+        { src: "assets/mkya/mkya-3.webp", thumb: "assets/mkya/mkya-3-t.webp", alt: { ar: "حجز الموعد", en: "Booking" }, caption: { ar: "حجز الموعد بالتاريخين الميلادي والهجري", en: "Booking with Gregorian and Hijri dates" } },
+        { src: "assets/mkya/mkya-4.webp", thumb: "assets/mkya/mkya-4-t.webp", alt: { ar: "تأكيد الموعد", en: "Confirmation" }, caption: { ar: "تأكيد الموعد", en: "The booking confirmation" } }
+      ]
+    },
+    links: []
+  },
+
+  {
     id: "dub",
     sectors: ["consulting", "tech"],
     size: "regular",
@@ -162,7 +284,7 @@ window.PROJECTS = [
         { src: "assets/dub/stats.webp", alt: { ar: "إحصائيات نظام الدبلجة: الاعتمادات الشهرية والتراكمية", en: "Dubbing stats: monthly and cumulative approvals" }, caption: { ar: "الاعتمادات الشهرية والتراكمية لكل فترة", en: "Monthly and cumulative approvals per period" } }
       ]
     },
-    links: []
+    links: [{ label: { ar: "افتح اللوحة", en: "Open the dashboard" }, href: "https://dub-dashboard.up.railway.app/" }]
   },
 
   {
@@ -274,6 +396,84 @@ window.PROJECTS = [
       en: ["8 major cities", "Duplicates and incomplete records removed", "Segmented by business type"]
     },
     visual: { type: "mock", name: "leads" },
+    links: []
+  },
+
+  {
+    id: "hr",
+    sectors: ["tech"],
+    size: "regular",
+    own: true,
+    status: { ar: "قيد الدراسة", en: "Under study" },
+    title: { ar: "منصة موارد بشرية مع استشارات HR", en: "HR platform with on-demand HR consulting" },
+    summary: {
+      ar: "منصة سحابية أدرسها للمنشآت الصغيرة والمتوسطة: الموظفون والعقود والحضور والرواتب في مكان واحد، مع قسم «استشر خبير HR».",
+      en: "A cloud platform I'm studying for small and mid-sized businesses: employees, contracts, attendance and payroll in one place, with an \u201cAsk an HR expert\u201d section."
+    },
+    problem: {
+      ar: "المنشأة الصغيرة توزّع شؤون موظفيها بين ملفات وجداول، وحين يظهر سؤال في نظام العمل لا تجد من تسأله إلا بعقد استشاري منفصل.",
+      en: "Small businesses scatter employee affairs across files and spreadsheets, and when a labor-law question comes up, the only way to ask is a separate consulting contract."
+    },
+    solution: {
+      ar: "منصة واحدة على الويب والجوال تجمع إدارة الموظفين والعقود والحضور والإجازات والرواتب، مع مساعد ذكاء اصطناعي يجيب عن أسئلة نظام العمل أو يحيلها إلى مستشار متخصص.",
+      en: "One platform on web and mobile bringing together employees, contracts, attendance, leave and payroll, with an AI assistant that answers labor-law questions or routes them to a specialist consultant."
+    },
+    result: {
+      ar: "منصة تغني المنشأة الصغيرة عن نظامِ موارد بشرية ومستشارٍ منفصلَين، وتكون قابلة للربط مع مدد وقوى والتأمينات.",
+      en: "A platform that replaces a separate HR system and a separate consultant for small businesses, ready to connect with Mudad, Qiwa and GOSI."
+    },
+    labels: { solution: "dh_solution", result: "dh_goal" },
+    phases: [
+      { tag: { ar: "الآن", en: "Now" }, text: { ar: "التصور التقني والمعمارية", en: "Technical concept and architecture" } },
+      { tag: { ar: "التالي", en: "Next" }, text: { ar: "النسخة الأولى", en: "First version" } }
+    ],
+    features: {
+      ar: ["ويب وتطبيق جوال", "قابلة للربط مع مدد وقوى والتأمينات", "مساعد ذكاء اصطناعي لأسئلة نظام العمل", "إحالة إلى مستشار HR متخصص"],
+      en: ["Web and mobile app", "Ready to connect with Mudad, Qiwa and GOSI", "An AI assistant for labor-law questions", "Referral to a specialist HR consultant"]
+    },
+    visual: {
+      type: "image",
+      src: "assets/hr-concept.webp",
+      alt: { ar: "تصوّر لواجهة منصة الموارد البشرية مع نافذة «استشر خبير HR»", en: "Concept of the HR platform with the \u201cAsk an HR expert\u201d window" }
+    },
+    note: { ar: "تصوّر توضيحي", en: "Concept" },
+    links: []
+  },
+
+  {
+    id: "elite",
+    sectors: ["tech"],
+    size: "regular",
+    own: true,
+    status: { ar: "قيد الدراسة", en: "Under study" },
+    title: { ar: "منصة ربط للزواج بين النخبة والمتعلمين", en: "A marriage-matching platform for accomplished, educated people" },
+    summary: {
+      ar: "منصة رقمية أدرس جدواها، تربط بين النخبة والمتعلمين بهدف الزواج انطلاقًا من الاهتمامات المهنية والدراسية المشتركة.",
+      en: "A digital platform I'm studying: it connects accomplished, educated people for marriage, starting from shared professional and academic interests."
+    },
+    problem: {
+      ar: "منصات التعارف العامة لا تناسب من يبحث عن شريك يشاركه مستواه التعليمي واهتماماته الجادة، فيضيع وقته في ترشيحات بعيدة عنه.",
+      en: "General matching platforms don't suit people looking for a partner who shares their education and serious interests, so their time goes to matches far from what they want."
+    },
+    solution: {
+      ar: "منصة يُبنى الترشيح فيها على الاهتمامات المشتركة المهنية أو الدراسية، فيلتقي الطرفان على أرضية حقيقية من البداية.",
+      en: "A platform where matching is built on shared professional or academic interests, so both sides start from real common ground."
+    },
+    result: {
+      ar: "ترشيحات أقل وأدق، تقود إلى تواصل جاد بهدف الزواج.",
+      en: "Fewer, more accurate matches that lead to serious contact aimed at marriage."
+    },
+    labels: { solution: "dh_solution", result: "dh_goal" },
+    phases: [
+      { tag: { ar: "الآن", en: "Now" }, text: { ar: "دراسة الجدوى", en: "Feasibility study" } },
+      { tag: { ar: "التالي", en: "Next" }, text: { ar: "بناء النسخة الأولى", en: "Building the first version" } }
+    ],
+    visual: {
+      type: "image",
+      src: "assets/match-concept.webp",
+      alt: { ar: "تصوّر لفكرة المطابقة: ملفان مهنيان بينهما اهتمامات مشتركة", en: "Concept of the matching idea: two professional profiles with shared interests" }
+    },
+    note: { ar: "تصوّر توضيحي", en: "Concept" },
     links: []
   },
 
